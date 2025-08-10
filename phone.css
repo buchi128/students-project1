@@ -1,0 +1,82 @@
+@media (min-width:320px) and (max-width:480px){
+  *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+ nav{
+  width:100%;
+  background-color:rgb(255, 255, 255);
+  border-top:2px solid purple;
+  display:block;
+  justify-content: space-evenly;
+  padding: 10px 70px;
+  align-items: center;
+  margin-left: 2px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.301);
+ }
+ ul{ 
+   display: flex;
+   gap: 20px;
+   list-style: none;
+ }
+ section{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 10px 70px;
+  height: 100vh;
+ }
+ .logo{
+  font-size: 30px;
+ }
+ .writeup h1{
+font-size: 30px;
+color: purple;
+ }
+ .writeup p{
+  font-size: 22px;
+ }
+ .writeup button{
+  margin: 14px 0px;
+  padding: 15px;
+  width: 200px;
+  border: none;
+  border-radius: 20px;
+  background-color: purple;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+ }
+ .writeup button:hover{
+  background-color: black;
+ }
+ ul li:hover{
+  background-color: purple;
+ }
+ .flex-container{
+  display: flex;
+  height: 100px;
+  gap:20px;
+  flex-wrap: wrap;
+  align-items: center;
+  width: 100%;
+  /* justify-content:space-between; */
+  padding: 30px 100px;
+  /* flex-direction:column-reverse; */
+  
+  
+  
+ }
+ .flex-items{
+     height: 200px;
+     width: 300px;
+     border: 2px solid goldenrod;
+     flex-direction: column;
+
+ }
+
+}
+    
+  
